@@ -8,7 +8,7 @@
 
 > [!CAUTION]
 > **UNINSTALL the official plugin before installing a VierAI fork. Disabling it is NOT enough.**
-> A disabled official copy can still clash with the fork (same settings, commands or hooks), and the fork won't work right. In `/xlplugins`, open **Installed Plugins**, find the official version and click **Uninstall**, then install the VierAI-fied one.
+> A disabled official copy can still clash with the fork (same settings, commands or hooks), and the fork won't work right. In `/xlplugins`, open **Installed Plugins**, find the official version and click **Uninstall**, then install the VierAI-fied one. Uninstalling does not delete your settings: they stay on disk. Most VierAI-fied forks are drop-in replacements that pick them up, so there's nothing to reconfigure: PlayerSync, Customize+ and Chat Bubbles+ use them as-is, and XIV Instant Messenger, Chat 2 and XIVDeck copy them over on first start. Wholist (VierAI-fied) is the exception and starts with fresh settings.
 
 ## 🧩 Dalamud custom repo
 

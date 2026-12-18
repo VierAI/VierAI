@@ -8,7 +8,7 @@
 
 > [!CAUTION]
 > **UNINSTALL the official plugin before installing a VierAI fork. Disabling it is NOT enough.**
-> A disabled official copy can still clash with the fork (same settings, commands or hooks), and the fork won't work right. In `/xlplugins`, open **Installed Plugins**, find the official version and click **Uninstall**, then install the VierAI-fied one. Uninstalling does not delete your settings: they stay on disk. Most VierAI-fied forks are drop-in replacements that pick them up, so there's nothing to reconfigure: PlayerSync, Customize+ and Chat Bubbles+ use them as-is, and XIV Instant Messenger, Chat 2 and XIVDeck copy them over on first start. Wholist (VierAI-fied) is the exception and starts with fresh settings.
+> A disabled official copy can still clash with the fork (same settings, commands or hooks), and the fork won't work right. In `/xlplugins`, open **Installed Plugins**, find the official version and click **Uninstall**, then install the VierAI-fied one. Uninstalling does not delete your settings: they stay on disk. Most VierAI-fied forks are drop-in replacements that pick them up, so there's nothing to reconfigure: PlayerSync, Customize+ and Chat Bubbles+ use them as-is, and XIV Instant Messenger, Chat 2, XIVDeck and QuickSymbols copy them over on first start, and Glamourer uses the same settings folder as the official plugin. Wholist (VierAI-fied) is the exception and starts with fresh settings. Advanced Party Finder and Friend Status Sweep are original VierAI plugins, so there is no official version to uninstall.
 
 ## 🧩 Dalamud custom repo
 
@@ -33,6 +33,9 @@ https://raw.githubusercontent.com/VierAI/DalamudPlugins/main/vierai.json
 | **XIVDeck** (VierAI-fied) | [VierAI/XIVDeck](https://github.com/VierAI/XIVDeck) | Use an Elgato Stream Deck as a hotbar. Adds real action and hotbar icons on your keys and lighter hotbar scanning. Needs the XIVDeck Stream Deck plugin too. |
 | **Wholist** (VierAI-fied) | [VierAI/Wholist](https://github.com/VierAI/Wholist) | A compact list of nearby players, like WoW's `/who`. Adds an Open in Messenger option and a lighter nearby-player counter. |
 | **Friend Status Sweep** | [VierAI/FriendStatusSweep](https://github.com/VierAI/FriendStatusSweep) | Original VierAI plugin. Refreshes every off-world friend's online status one at a time and tells you when it's done. |
+| **QuickSymbols** (VierAI-fied) | [VierAI/QuickSymbols](https://github.com/VierAI/QuickSymbols) | Adds a quick special-symbol picker beside the chat mode button. `/qs` and the symbol picker also work when the game chat is hidden, sending symbols to Chat 2 or XIM or copying them to the clipboard. |
+| **Advanced Party Finder** | [VierAI/AdvancedPartyFinder](https://github.com/VierAI/AdvancedPartyFinder) | Original VierAI plugin. Captures Party Finder listings across pages, decodes stylized glyphs, merges duplicate venue ads, tags venues, and travels there with Lifestream. |
+| **Glamourer** (VierAI-fied) | [VierAI/Glamourer](https://github.com/VierAI/Glamourer) | Change and save the appearance of players. Adds Keep Sticky Outfit, which re-applies your last look after zone changes, and fixes bust size and dyes being reset. |
 
 Versions are always current in `/xlplugins`.
 
